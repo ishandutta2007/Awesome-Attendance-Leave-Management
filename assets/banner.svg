@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;190;160" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Decorative Pills (Bottom/Sides, away from center text) -->
+  <g opacity="0.85">
+    <rect x="80" y="248" width="145" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="y" values="248;243;248" dur="4s" repeatCount="indefinite" />
+    </rect>
+    <text x="152" y="269" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      ⏱️ Time-Clock
+      <animate attributeName="y" values="269;264;269" dur="4s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="245" y="248" width="150" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="y" values="248;253;248" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="320" y="269" text-anchor="middle" fill="#a5b4fc" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      🏖️ PTO &amp; Leave
+      <animate attributeName="y" values="269;274;269" dur="4.5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="805" y="248" width="155" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="y" values="248;243;248" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="882" y="269" text-anchor="middle" fill="#d8b4fe" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      📅 Shift Rosters
+      <animate attributeName="y" values="269;264;269" dur="4.2s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="980" y="248" width="140" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="y" values="248;253;248" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="1050" y="269" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      🤖 ChatOps Bots
+      <animate attributeName="y" values="269;274;269" dur="3.8s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Animated Top Accent Bar -->
+  <rect x="400" y="42" width="400" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="320;440;320" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="x" values="440;380;440" dur="5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Foreground Title & Subtitle (Drawn last so never obscured) -->
+  <text x="600" y="132" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+    Awesome Attendance &amp; Leave Management
+  </text>
+  <text x="600" y="182" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">
+    Curated Open-Source &amp; SaaS Leave, PTO, Time-Clock &amp; HRIS Tools
+  </text>
+</svg>
