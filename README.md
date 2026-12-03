@@ -110,7 +110,18 @@ Contributions are welcome! Please feel free to submit a Pull Request to add more
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Attendance-Leave-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Attendance-Leave-Management&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Attendance-Leave-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Attendance-Leave-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Attendance & Leave Management**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing your favorite tools
+- 📢 **Sharing** it with your team and community
+
+You can also support my work by buying me a coffee via **[GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** ☕.
 
 ---
 
