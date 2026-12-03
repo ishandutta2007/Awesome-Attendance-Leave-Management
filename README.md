@@ -1,14 +1,8 @@
-# Awesome-Attendance-Leave-Management
-
 # Awesome Attendance & Leave Management [![Awesome](https://awesome.re)](https://awesome.re)
 
+A curated list of the best **open-source attendance & leave management software**, **PTO & absence tracking tools** (Timetastic, Calamari, and LeaveBoard alternatives), **open-source HRIS suites** with attendance and leave modules, **employee time-clock & shift scheduling platforms** (Deputy and When I Work alternatives), **Slack/Teams ChatOps leave bots**, **biometric attendance integrations**, and **commercial SaaS workforce management platforms**.
 
-
-Top Attendance Leave Management (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source attendance & leave management software, dedicated PTO & absence tracking tools (Timetastic / Calamari / LeaveBoard alternatives), open-source HRIS suites with attendance & leave modules, employee time-clock & shift scheduling platforms (Deputy / When I Work alternatives), Slack/Teams ChatOps leave bots, and commercial SaaS attendance & workforce platforms.
+> 🌟 **Star this repository** if you find it useful for discovering self-hosted HR, time tracking, and leave management solutions!
 
 
 
